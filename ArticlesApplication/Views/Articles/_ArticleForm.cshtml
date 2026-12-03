@@ -1,0 +1,21 @@
+﻿@model Article
+
+<div asp-validation-summary="ModelOnly" class="error"></div>
+
+<div class="field">
+    <label asp-for="Title"></label>
+    <input asp-for="Title" />
+    <span asp-validation-for="Title" class="error"></span>
+</div>
+
+<div class="field">
+    <label asp-for="Author"></label>
+    <input asp-for="Author" />
+    <span asp-validation-for="Author" class="error"></span>
+</div>
+
+<div class="field">
+    <label asp-for="Content"></label>
+    <textarea asp-for="Content" rows="12"></textarea>
+    <span asp-validation-for="Content" class="error"></span>
+</div>

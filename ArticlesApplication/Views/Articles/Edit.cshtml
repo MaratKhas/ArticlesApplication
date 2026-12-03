@@ -1,0 +1,16 @@
+﻿@model Article
+
+@{
+    ViewData["Title"] = "Редактирование публикации";
+}
+
+<h1>Редактирование публикации</h1>
+
+<form class="form" asp-controller="Articles" asp-action="Edit" asp-route-id="@Model.Id" method="post">
+    <partial name="_ArticleForm" model="Model" />
+
+    <div class="actions">
+        <button type="submit" class="button">Сохранить</button>
+        <a class="link" asp-controller="Articles" asp-action="Index">Отмена</a>
+    </div>
+</form>
